@@ -5,6 +5,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const inputField = document.getElementById('chat-input');
     const messagesArea = document.getElementById('chat-messages');
 
+    // Prevent errors if chatbot elements are missing on certain pages
+    if (!toggleBtn || !chatBox || !sendBtn || !inputField || !messagesArea) return;
+
     toggleBtn.addEventListener('click', () => {
         chatBox.style.display = chatBox.style.display === 'flex' ? 'none' : 'flex';
     });
