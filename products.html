@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstruLife - Band Instruments Store</title>
+    <meta name="description" content="Browse our catalog of 5 top band instruments with secure payment via Xendit and GCash QR.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">InstruLife</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Band Instrument Listings</h2>
+        <div class="products-grid" style="margin-top: 2rem;">
+            <div class="product-card">
+                <img src="assets/guitar.jpg" alt="Electric Guitar">
+                <h3>Fender Stratocaster</h3>
+                <div class="price">₱45,000</div>
+                <button class="btn" onclick="buyItem('Fender Stratocaster', 45000)">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/drums.jpg" alt="Drum Kit">
+                <h3>Pearl Export Drum Kit</h3>
+                <div class="price">₱58,000</div>
+                <button class="btn" onclick="buyItem('Pearl Export Drum Kit', 58000)">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/keyboard.jpg" alt="Synthesizer">
+                <h3>Roland Juno-DS 61</h3>
+                <div class="price">₱52,000</div>
+                <button class="btn" onclick="buyItem('Roland Juno-DS 61', 52000)">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/bass.jpg" alt="Bass Guitar">
+                <h3>Music Man StingRay</h3>
+                <div class="price">₱65,000</div>
+                <button class="btn" onclick="buyItem('Music Man StingRay', 65000)">Buy Now</button>
+            </div>
+            <div class="product-card">
+                <img src="assets/sax.jpg" alt="Saxophone">
+                <h3>Yamaha YAS-280 Saxophone</h3>
+                <div class="price">₱72,000</div>
+                <button class="btn" onclick="buyItem('Yamaha YAS-280 Saxophone', 72000)">Buy Now</button>
+            </div>
+        </div>
+
+        <div style="margin-top: 3rem; text-align: center;">
+            <h3>Scan to Pay via GCash</h3>
+            <p style="margin-bottom: 1rem;">Use your GCash app to scan the QR code below for instant local payment.</p>
+            <img src="assets/gcash-qr.jpg" alt="GCash QR Code" style="max-width: 250px; border: 2px solid #ccc; border-radius: 8px;">[cite: 1]
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 InstruLife. Secure payments via Xendit & GCash.</p>
+    </footer>
+
+    <script src="js/store.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
